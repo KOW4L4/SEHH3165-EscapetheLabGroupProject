@@ -1,0 +1,132 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/frag5MainLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/frag5tv1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:layout_centerHorizontal="true"
+        android:text="Stage 5: Shake the Sample"
+        android:textColor="#000000"
+        android:textSize="24sp" />
+
+    <TextView
+        android:id="@+id/frag5tv2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/frag5tv1"
+        android:layout_marginTop="20dp"
+        android:layout_centerHorizontal="true"
+        android:gravity="center"
+        android:text="Drag each colored flask to the big flask and SHAKE!"
+        android:textColor="#000000"
+        android:textSize="20sp" />
+
+    <FrameLayout
+        android:id="@+id/frag5FlaskContainer"
+        android:layout_width="330dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/frag5tv2"
+        android:layout_centerHorizontal="true"
+        >
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/frag5_greyFlask"
+                android:layout_width="330dp"
+                android:layout_height="330dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginVertical="10dp"
+                android:src="@drawable/flask_grey" />
+<!--            android:layout_below="@id/frag5tv2"-->
+
+            <ProgressBar
+                android:id="@+id/frag5ProgressBar"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="330dp"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_below="@id/frag5_greyFlask"
+                android:layout_marginVertical="10dp"
+                android:max="3"
+                android:progress="0" />
+
+            <ImageView
+                android:id="@+id/frag5_red_flask"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_below="@id/frag5ProgressBar"
+                android:layout_alignParentStart="true"
+                android:src="@drawable/flask_red" />
+
+            <ImageView
+                android:id="@+id/frag5_yellow_flask"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_below="@id/frag5ProgressBar"
+                android:layout_centerHorizontal="true"
+                android:src="@drawable/flash_yellow" />
+
+            <ImageView
+                android:id="@+id/frag5_blue_flask"
+                android:layout_width="110dp"
+                android:layout_height="110dp"
+                android:layout_below="@id/frag5ProgressBar"
+                android:layout_alignParentEnd="true"
+                android:src="@drawable/flask_blue" />
+
+            <TextView
+                android:id="@+id/frag5tvCleared"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:text="Good job! Stage 5 cleared!"
+                android:textSize="24sp"
+                android:textColor="#8330A4"
+                android:visibility="gone"
+                />
+
+            <TextView
+                android:id="@+id/frag5tvFailed"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerInParent="true"
+                android:gravity="center"
+                android:text="Oh no! It Spilled! Restart the level!"
+                android:textSize="24sp"
+                android:textColor="#8330A4"
+                android:visibility="gone"
+                />
+
+        </RelativeLayout>
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/frag5_back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/frag5FlaskContainer"
+        android:layout_centerHorizontal="true"
+        android:text="Back to Level Select"
+        android:visibility="visible" />
+
+    <Button
+        android:id="@+id/frag5_restart_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/frag5FlaskContainer"
+        android:layout_centerHorizontal="true"
+        android:text="Restart"
+        android:visibility="gone" />
+
+</RelativeLayout>

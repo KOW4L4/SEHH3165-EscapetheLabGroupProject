@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/titleText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Stage 4: Morse Code Analyzer"
+        android:textSize="24sp"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/instructionsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/titleText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="Create the morse code pattern by tapping (dot) and holding (dash) the microphone"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:gravity="center_horizontal"
+        android:paddingHorizontal="16dp" />
+        
+    <TextView
+        android:id="@+id/patternText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/instructionsText"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="24dp"
+        android:text="Voice Lock Pattern: • — • —"
+        android:textSize="18sp"
+        android:textColor="#3F51B5" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/patternText"
+        android:layout_above="@id/statusText"
+        android:layout_margin="32dp">
+
+        <ImageView
+            android:id="@+id/micButton"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center"
+            android:src="@drawable/ic_microphone"
+            android:background="@drawable/circle_button"
+            android:padding="24dp" />
+
+        <ProgressBar
+            android:id="@+id/recordingProgress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal|bottom"
+            android:layout_marginBottom="48dp"
+            android:max="100"
+            android:progress="0"
+            android:progressTint="#3F51B5"
+            android:visibility="invisible" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="16dp"
+        android:text="Tap for dot (•), hold for dash (—)"
+        android:textSize="18sp"
+        android:textColor="#3F51B5" />
+
+    <Button
+        android:id="@+id/completionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:text="Proceed to Next Stage"
+        android:visibility="invisible" />
+
+</RelativeLayout>

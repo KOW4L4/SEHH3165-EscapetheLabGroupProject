@@ -1,0 +1,75 @@
+local.properties
+run.sh
+
+# Gradle files
+.gradle/
+build/
+*/build/
+
+# Local configuration file
+local.properties
+
+# Android Studio / IntelliJ IDEA files
+*.iml
+.idea/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/gradle.xml
+.idea/assetWizardSettings.xml
+.idea/dictionaries
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/misc.xml
+
+# Generated files
+bin/
+gen/
+out/
+
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Native build folders
+.externalNativeBuild/
+.cxx/
+
+# Log files
+*.log
+
+# Android Studio captures folder
+captures/
+
+# Google Services (ex. APIs or Firebase)
+google-services.json
+
+# Signing configs
+keystore.properties
+*.jks
+*.keystore
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Debug builds
+app/debug/
+app/release/
+
+# Navigation editor temp files
+.navigation/
+/.vscode

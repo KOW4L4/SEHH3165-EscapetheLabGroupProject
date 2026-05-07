@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Shadow -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#40000000" /> <!-- Semi-transparent black for shadow -->
+            <size
+                android:width="300dp"
+                android:height="300dp" />
+            <padding
+                android:left="5dp"
+                android:top="5dp"
+                android:right="5dp"
+                android:bottom="5dp" />
+        </shape>
+    </item>
+    <!-- Outer Ring (Metallic Border) -->
+    <item>
+        <shape android:shape="oval">
+            <gradient
+                android:startColor="#FFCCCCCC"
+                android:endColor="#FF888888"
+                android:angle="45" />
+            <size
+                android:width="290dp"
+                android:height="290dp" />
+            <padding
+                android:left="10dp"
+                android:top="10dp"
+                android:right="10dp"
+                android:bottom="10dp" />
+        </shape>
+    </item>
+    <!-- Inner Background (for the DialView) -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#FF333333" /> <!-- Dark gray background -->
+            <size
+                android:width="270dp"
+                android:height="270dp" />
+        </shape>
+    </item>
+</layer-list>

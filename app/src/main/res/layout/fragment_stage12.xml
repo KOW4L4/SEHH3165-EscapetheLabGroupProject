@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/background_gradient_math"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"
+        android:text="Stage 12: Math Puzzle"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!-- Equation Display with Decorative Border -->
+
+    <!-- Input Field for Answer -->
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/equation_border">
+
+        <TextView
+            android:id="@+id/equation_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:padding="10dp"
+            android:text="2 + x = 5"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp" />
+    </FrameLayout>
+
+    <EditText
+        android:id="@+id/answer_input"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:hint="Enter value of x"
+        android:inputType="none"
+        android:textSize="18sp"
+        android:padding="10dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:enabled="false"
+        android:cursorVisible="false" />
+
+    <!-- Numpad Layout with Decorative Border -->
+
+    <FrameLayout
+        android:layout_width="267dp"
+        android:layout_height="398dp"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/numpad_border">
+
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:columnCount="3"
+            android:padding="10dp"
+            android:rowCount="5">
+
+            <!-- Row 1: 7, 8, 9 -->
+            <Button
+                android:id="@+id/button_7"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="7"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_8"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="8"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_9"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="9"
+                android:textSize="18sp" />
+
+            <!-- Row 2: 4, 5, 6 -->
+            <Button
+                android:id="@+id/button_4"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="4"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_5"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="5"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_6"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="6"
+                android:textSize="18sp" />
+
+            <!-- Row 3: 1, 2, 3 -->
+            <Button
+                android:id="@+id/button_1"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="1"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_2"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="2"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_3"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="3"
+                android:textSize="18sp" />
+
+            <!-- Row 4: Negative, 0, Delete -->
+            <Button
+                android:id="@+id/button_negative"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="-"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_0"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="0"
+                android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/button_delete"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="⌫"
+                android:textSize="18sp" />
+
+            <!-- Row 5: Clear -->
+            <Button
+                android:id="@+id/button_clear"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_columnSpan="3"
+                android:layout_gravity="fill_horizontal"
+                android:layout_margin="5dp"
+                android:background="@drawable/numpad_button_background"
+                android:text="C"
+                android:textSize="18sp" />
+
+        </GridLayout>
+    </FrameLayout>
+
+    <!-- Submit Button -->
+
+    <Button
+        android:id="@+id/back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@drawable/submit_button_background"
+        android:text="Back to Level Select"
+        android:textColor="#FFFFFF"
+        android:visibility="invisible"
+        tools:visibility="visible" />
+
+    <TextView
+        android:id="@+id/success_message"
+        android:layout_width="145dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:text="Success!"
+        android:textColor="#4CAF50"
+        android:textSize="24sp"
+        android:visibility="gone"
+        tools:visibility="visible" />
+
+    <Button
+        android:id="@+id/submit_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/submit_button_background"
+        android:text="Submit"
+        android:textColor="#FFFFFF" />
+
+    <!-- Feedback Text -->
+    <TextView
+        android:id="@+id/feedback_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textColor="#FF0000"
+        android:layout_gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Back Button (Initially Hidden) -->
+
+</LinearLayout>

@@ -1,0 +1,19 @@
+<resources>
+    <!-- Existing strings -->
+    <string name="app_name">EscapeTheLabGroupProject</string>
+    <string name="username_label">Username: %s</string>
+    <string name="total_score_label">Total Score: %d</string>
+    <string name="completed_stages_label">Completed Stages: %s</string>
+    <string name="not_logged_in">Not Logged In</string>
+    <string name="none">None</string>
+    <string name="scoreboard_title">Scoreboard</string>
+    <string name="your_stats">Your Stats</string>
+    <string name="top_players">Top Players</string>
+    <string name="back_to_level_select">Back to Level Select</string>
+
+    <!-- New strings for column headings -->
+    <string name="ranking_header">Ranking</string>
+    <string name="username_header">Username</string>
+    <string name="score_header">Score</string>
+    <string name="completed_stages_header">Completed Stages</string>
+</resources>

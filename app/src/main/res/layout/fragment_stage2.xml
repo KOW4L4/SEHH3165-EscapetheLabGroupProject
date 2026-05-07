@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Canvas for drawing connection lines -->
+    <View
+        android:id="@+id/wire_canvas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Left Side Wire Heads -->
+    <LinearLayout
+        android:id="@+id/left_wire_heads"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginStart="32dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/left_red_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/wire_red_shadow"
+            android:elevation="8dp" />
+
+        <View
+            android:id="@+id/left_green_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/wire_green_shadow"
+            android:elevation="8dp" />
+
+        <View
+            android:id="@+id/left_blue_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/wire_blue_shadow"
+            android:elevation="8dp" />
+    </LinearLayout>
+
+    <!-- Right Side Wire Heads -->
+    <LinearLayout
+        android:id="@+id/right_wire_heads"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="32dp"
+        android:gravity="center_vertical"
+        android:orientation="vertical">
+
+        <View
+            android:id="@+id/right_green_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/wire_green_shadow"
+            android:elevation="8dp" />
+
+        <View
+            android:id="@+id/right_blue_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginBottom="16dp"
+            android:background="@drawable/wire_blue_shadow"
+            android:elevation="8dp" />
+
+        <View
+            android:id="@+id/right_red_wire"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:background="@drawable/wire_red_shadow"
+            android:elevation="8dp" />
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center_horizontal"
+        android:text="Stage 2: Wire Connection"
+        android:textColor="#000000"
+        android:textSize="24sp" />
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/back_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="32dp"
+        android:text="Back to Level Select"
+        android:visibility="gone"/>
+
+    <!-- Success Message -->
+    <TextView
+        android:id="@+id/success_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_above="@id/back_button"
+        android:layout_below="@id/title_text"
+        android:layout_marginTop="160dp"
+        android:layout_marginBottom="16dp"
+        android:text="Success!"
+        android:textColor="#4CAF50"
+        android:textSize="24sp"
+        android:visibility="invisible" />
+</RelativeLayout>
